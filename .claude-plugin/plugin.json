@@ -1,0 +1,16 @@
+{
+  "name": "sovra-claude",
+  "version": "0.1.0",
+  "description": "Let Claude, Anthropic's coding helper, do the coding in your Sovra projects. Sovra installs it, signs you in with Anthropic and checks it works; you choose it under More in any Code project. Every change is shown, asks first the way Sovra's own helper does, and can be undone.",
+  "homepage": "https://github.com/Sovra-AI/sovra-claude",
+  "repository": "https://github.com/Sovra-AI/sovra-claude",
+  "license": "MIT",
+  "keywords": [
+    "sovra",
+    "coding",
+    "agent-client-protocol",
+    "claude",
+    "claude-code",
+    "anthropic"
+  ]
+}
